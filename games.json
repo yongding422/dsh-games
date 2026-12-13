@@ -1,0 +1,19 @@
+{
+  "format": "dsh-games-feed",
+  "version": 1,
+  "name": "yongding422's games",
+  "author": "yongding422",
+  "updatedAt": "2026-12-13T14:59:23.873Z",
+  "games": [
+    {
+      "slug": "tank-battle-3d",
+      "title": "像素坦克大战 3D",
+      "url": "tank-battle-3d/",
+      "cover": "tank-battle-3d/cover.jpg",
+      "dimension": "3d",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-13T14:59:23.873Z"
+    }
+  ],
+  "wall": null
+}
